@@ -42,10 +42,10 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.2",
+    "nn-diagram": "^0.1.1",
     "tailwindcss": "^4",
-    "typescript": "^5",
-    "nn-diagram": "^0.1.0",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.15",
+    "typescript": "^5"
   },
   "license": "MIT",
   "packageManager": "pnpm@11.0.8"

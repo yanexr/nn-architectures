@@ -100,8 +100,8 @@ importers:
         specifier: 16.4.2
         version: 16.4.2(@typescript-eslint/parser@8.73.0(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.3))(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.3)
       nn-diagram:
-        specifier: ^0.1.0
-        version: 0.1.0
+        specifier: ^0.1.1
+        version: 0.1.1
       tailwindcss:
         specifier: ^4
         version: 4.3.5
@@ -3295,8 +3295,8 @@ packages:
       sass:
         optional: true
 
-  nn-diagram@0.1.0:
-    resolution: {integrity: sha512-1xSqf67V55i/Zen1YaP1ccEfURbrwncZEGL+38qaBWWvkTGqNrmT1ssD2hTjf9TdxLNc6kky423bJELZojlk3w==}
+  nn-diagram@0.1.1:
+    resolution: {integrity: sha512-9f3dGFIbmonruGRvCC+ZBRJDLYA8y6X/JJUNYb/jpGJ/eo9ixIoyzjw8jg35fp5RwKEwbjs9PxRaSd5siy1pig==}
     hasBin: true
 
   node-exports-info@1.6.2:
@@ -7642,7 +7642,7 @@ snapshots:
       - '@types/node'
       - babel-plugin-macros
 
-  nn-diagram@0.1.0:
+  nn-diagram@0.1.1:
     dependencies:
       katex: 0.19.1
       playwright-core: 1.65.1
